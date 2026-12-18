@@ -1,0 +1,42 @@
+# Terraform working directory and local state
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.tfstate.lock.info
+
+# Saved binary execution plans
+*.tfplan
+*.plan
+
+# Local variable values (may contain credentials)
+*.tfvars
+*.tfvars.json
+!terraform.tfvars.example
+
+# Local Terraform CLI configuration and overrides
+.terraformrc
+terraform.rc
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Logs and crash reports
+crash.log
+crash.*.log
+*.log
+
+# Local credentials, private keys, and environment files
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# Operating system / editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Keep the provider dependency lock file in version control.
+!.terraform.lock.hcl
